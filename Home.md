@@ -1,1 +1,3 @@
-Welcome to the switching wiki!
+## Idees
+
+- [Restructuració de libComXML i switching]]
