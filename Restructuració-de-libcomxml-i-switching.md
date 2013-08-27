@@ -4,13 +4,13 @@ Jo ho separaria com a:
 
 **switching.in** i **switching.out** quedant:
 
+* `swiching.data`
+* `switching.helpers`
 * `switching.in`
   * `switching.in.messages`
-  * `switching.in.data`
   * `switching.in.types`
 * `switching.out`
   * `switching.out.messages`
-  * `switching.out.helpers`
   * `switching.out.funcions`
 
 Els imports per l'exportació d'un F1
