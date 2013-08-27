@@ -1,3 +1,3 @@
 ## Idees
 
-- [Restructuració de libComXML i switching]
+- [[Restructuració de libComXML i switching]]
